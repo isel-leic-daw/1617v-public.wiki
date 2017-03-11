@@ -10,10 +10,11 @@
   * Course introduction.
   
 * W2 - 6/3
-  
+  * [The architecture of the World Wide Web](http://www.w3.org/TR/webarch/): information space, resources, identification and [URIs](https://tools.ietf.org/html/rfc3986), interaction, and formats. 
+  * [The HTTP protocol](https://tools.ietf.org/html/rfc7231): interaction pattern, message structure, method semantics and properties, status codes.  
   
 * W3 - 13/3
-  * Project 1 requirements
+  * [Project: delivery 1 requirements](project).
   
 * W4 - 20/3
   
