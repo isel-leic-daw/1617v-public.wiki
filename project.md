@@ -1,0 +1,54 @@
+# Project requirements 
+
+# Release 1
+
+## Goals 
+
+Create an academic management system accessible via an HTTP API.
+
+## Domain
+
+* Users
+  * There are two types of users: teachers and students.  
+  * Each user has a name and an email address.
+  * Each student has a unique number.
+  * Each teacher has a unique number.
+  * Only administrators can create users.
+
+* Course (a curricular unit such as "Software Laboratory")
+  * A course has an unique name (e.g. "Software Laboratory") and an unique acronym (e.g. "LS").
+  * A course has a coordinator teacher.
+  * For each semester, there may be zero or more classes ("turmas").
+  * Only administrators can create or remove courses.
+
+* A semester is characterized by
+  * The year (start year and end year), such as "1415".
+  * The semester in the year ("winter" or "summer").
+  * It is usual to represent a semester with a string such as "1415v".
+
+* Class ("turma")
+  * A class is associated with one course and one semester. There may be multiple classes for the same course in any given semester, with different identifiers (e.g. "D1" and "N1").
+  * A class has one or more teachers, and a teacher teaches in one or more classes on a given semester.
+  * A class has zero or more students.
+  * A class can be created or edited by the course's coordinator or by an administrator.
+  * The set of students can be edited by the course coordinator, by any class teacher or by an administrator. If the class has auto-enrollment enabled, then the students can also join or leave a class.  
+
+* Groups
+  * A group is a set of one or more students, formed in the context of a class. The maximum number of students may be different for each class.
+  * Groups can be created by the course coordinator, by any class teacher or by an administrator.
+  * Any student can join a group if it is enrolled in the class and the group's student limit wasn't reached yet.
+  * Any student can leave a group.
+
+## Additional requirements
+
+* Listings should support pagination and search.
+
+* Authentication should use the [HTTP Basic scheme] (https://tools.ietf.org/html/rfc7617). Better authentication mechanisms will be introduced in future releases.
+
+* Error information should use the format described in the [Problem Details for HTTP APIs](https://tools.ietf.org/html/rfc7807) specification.
+
+* The release 1 delivery must also include all the API documentation required to use it. Namely, it should be possible to create an API client just by using this documentation or the external documents referenced by it. However, the documentation should not hinder the API evolution.
+
+## Delivery
+
+* Release 1 must be delivery until April 25 (end of week 7), via the creation of a 0.1.0 tag on the GitHub repository.
