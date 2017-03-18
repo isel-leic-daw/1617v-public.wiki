@@ -18,6 +18,7 @@
   * [How to fail in HTTP APIs](https://pfelix.wordpress.com/2015/12/19/how-to-fail-in-http-apis/)
   * [Problem Details for HTTP APIs](https://tools.ietf.org/html/rfc7807)
   * [Hypertext Application Language](http://stateless.co/hal_specification.html), [RFC draft](https://tools.ietf.org/html/draft-kelly-json-hal-08)
+  * [Chapter 6. Media Type Selection and Design](http://chimera.labs.oreilly.com/books/1234000001708/ch06.html)
   
 * W4 - 20/3
   
