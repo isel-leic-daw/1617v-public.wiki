@@ -11,7 +11,9 @@
   
 * W2 - 6/3
   * [The architecture of the World Wide Web](http://www.w3.org/TR/webarch/): information space, resources, identification and [URIs](https://tools.ietf.org/html/rfc3986), interaction, and formats. 
-  * [The HTTP protocol](https://tools.ietf.org/html/rfc7231): interaction pattern, message structure, method semantics and properties, status codes.  
+  * [The HTTP protocol](https://tools.ietf.org/html/rfc7231): interaction pattern, message structure, method semantics and properties, status codes.
+  * [Chapter 1. The Internet, the World Wide Web, and HTTP](http://chimera.labs.oreilly.com/books/1234000001708/ch01.html)
+  * [Chapter 2. Web APIs](http://chimera.labs.oreilly.com/books/1234000001708/ch02.html)  
   
 * W3 - 13/3
   * [Project: delivery 1 requirements](project).
