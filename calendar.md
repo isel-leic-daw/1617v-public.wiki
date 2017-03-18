@@ -16,7 +16,7 @@
 * W3 - 13/3
   * [Project: delivery 1 requirements](project).
   * [How to fail in HTTP APIs](https://pfelix.wordpress.com/2015/12/19/how-to-fail-in-http-apis/)
-  * [https://tools.ietf.org/html/rfc7807](https://pfelix.wordpress.com/2015/12/19/how-to-fail-in-http-apis/)
+  * [Problem Details for HTTP APIs](https://tools.ietf.org/html/rfc7807)
   * [Hypertext Application Language](http://stateless.co/hal_specification.html), [RFC draft](https://tools.ietf.org/html/draft-kelly-json-hal-08)
   
 * W4 - 20/3
