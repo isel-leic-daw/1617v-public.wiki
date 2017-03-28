@@ -23,7 +23,15 @@
   * [Chapter 6. Media Type Selection and Design](http://chimera.labs.oreilly.com/books/1234000001708/ch06.html)
   
 * W4 - 20/3
-  
+  * [Hypertext Application Language](http://stateless.co/hal_specification.html)
+    * [RFC draft](https://tools.ietf.org/html/draft-kelly-json-hal-08)
+  * [Siren](https://github.com/kevinswiber/siren)
+    * [Video - "You need an API for that Gadget"](https://www.youtube.com/watch?v=ogrHFkLIIAk)
+  * [Collection+JSON](http://amundsen.com/media-types/collection/)
+  * [JSON Home](https://tools.ietf.org/html/draft-nottingham-json-home-06)
+  * [Spring Boot Example](https://github.com/isel-leic-daw/1617v-public/tree/master/code/jvm/spring-boot-first)
+    * [Spring Boot](https://projects.spring.io/spring-boot/)
+    * [Spring Boot Initializr](https://start.spring.io)
    
 * W5 - 27/3
   
