@@ -34,12 +34,14 @@
     * [Spring Boot Initializr](https://start.spring.io)
    
 * W5 - 27/3
-  
+ 
 
 * W6 - 3/4
+  * Friday: laboratory class
   
 
 * W7 - 17/4
+  * Friday: laboratory class
   * Project 1 delivery
 
 * W8 - 24/4
