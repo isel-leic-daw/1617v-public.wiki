@@ -34,6 +34,12 @@
     * [Spring Boot Initializr](https://start.spring.io)
    
 * W5 - 27/3
+  * [Code examples](https://github.com/isel-leic-daw/1617v-public/commit/3d2f378b16b5006bd6bc87fee11bc752da58aa3a)
+  * [Inversion of Control Containers and the Dependency Injection pattern](https://martinfowler.com/articles/injection.html)
+  * [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html)
+  * [Spring IoC Container](https://docs.spring.io/spring/docs/current/spring-framework-reference/html/beans.html)
+    * Prefer the [Java-based configuration](https://docs.spring.io/spring/docs/current/spring-framework-reference/html/beans.html#beans-java)
+  * [OpenAPI specification (Swagger)](https://github.com/OAI/OpenAPI-Specification)
  
 
 * W6 - 3/4
