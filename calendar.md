@@ -52,24 +52,33 @@
 
 * W8 - 24/4
   * Project 2 requirements
-  
+  * Plan - The ECMAScript 6 programming language: `let` and `const`, arrow functions, classes, symbols, iterables and iterators, generators, string interpolation and templates, destructuring, rest operator, ES6 modules.
 
 * W9 - 1/5
+  * Plan - Module bundling ([webpack](https://webpack.github.io)) and transpiling ([babel](https://babeljs.io)).
+  * Plan - Using [react.js](https://facebook.github.io/react/) to define the user interface.
   
 * W10 - 8/5
+  * Plan - Client side routing, the browser history API and [react router](https://github.com/ReactTraining/react-router).
 
 * W11 - 15/5
+  * Plan - Client side state management using [Redux](http://redux.js.org)
+  * Friday: laboratory class
 
-* W12 - 22/5
+* W12 - 22/5 
   * Project 2 delivery
+  * Plan - HTTP API authentication and authorisation using OAuth 2.0 and OpenID Connect.
 
 * S13 - 29/5
   * Project 3 requirements
+  * Plan - TBD
 
 * S14 - 5/6
+  * Plan - TBD
 
 * S15 - 12/6
   * End of regular classes
+  * No regular classes this week due to national and city holidays
 
 * S16 - 19/6
   * Project 3 delivery
