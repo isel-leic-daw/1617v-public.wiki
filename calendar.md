@@ -78,7 +78,7 @@
 
 * S15 - 12/6
   * End of regular classes
-  * No regular classes this week due to national and city holidays
+  * Plan - laboratory class
 
 * S16 - 19/6
   * Project 3 delivery
