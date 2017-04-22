@@ -54,6 +54,8 @@
   * Project 2 requirements
   * Plan - The ECMAScript 6 programming language: `let` and `const`, arrow functions, classes, symbols, iterables and iterators, generators, string interpolation and templates, destructuring, rest operator, ES6 modules
   * Javascript development
+    * ["ExploringJS" online book](http://exploringjs.com/es6/index.html)
+
     * [Promises](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise) 
     * linters: [StandardJS](https://github.com/feross/standard)
 
