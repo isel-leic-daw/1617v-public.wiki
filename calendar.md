@@ -52,7 +52,10 @@
 
 * W8 - 24/4
   * Project 2 requirements
-  * Plan - The ECMAScript 6 programming language: `let` and `const`, arrow functions, classes, symbols, iterables and iterators, generators, string interpolation and templates, destructuring, rest operator, ES6 modules.
+  * Plan - The ECMAScript 6 programming language: `let` and `const`, arrow functions, classes, symbols, iterables and iterators, generators, string interpolation and templates, destructuring, rest operator, ES6 modules
+  * Javascript development
+    * [Promises](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise) 
+    * linters: [StandardJS](https://github.com/feross/standard)
 
 * W9 - 1/5
   * Plan - Module bundling ([webpack](https://webpack.github.io)) and transpiling ([babel](https://babeljs.io)).
