@@ -1,5 +1,29 @@
 # Project requirements 
 
+# Release 2
+
+## Goals
+
+Create an academic management user interface, running on the browser and using exclusively the HTTP API developed for release 1 (except for loading of static content such as HTML, javascript and images).
+If required, that HTTP API can be changed to cater for the release 2 requirements
+
+## Requirements
+
+* The home page should show:
+  * the paginated list of all courses, if the user is not authenticated.
+  * the teacher details, if the user is a teacher.
+  * the student details, if the user is a student.
+
+* The application should support the navigability and actions presented in the following diagram.
+
+* All actions are allowed for an administrator.
+
+* Support for bookmarking and deep-linking is highly valued.
+
+## Delivery
+
+* The release 2 must be delivery until May 29 (end of week 12), via the creation of a 0.2.0 tag on the GitHub repository.
+
 # Release 1
 
 ## Goals 
