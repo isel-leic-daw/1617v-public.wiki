@@ -15,7 +15,6 @@ If required, that HTTP API can be changed to cater for the release 2 requirement
   * the student details, if the user is a student.
 
 * The application should support the navigability and actions presented in the following [diagram](https://raw.githubusercontent.com/isel-leic-daw/1617v-public/master/img/daw.png).
-
 [[https://raw.githubusercontent.com/isel-leic-daw/1617v-public/master/img/daw.png]]
 
 * An administrator can perform all actions.
