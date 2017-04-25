@@ -16,6 +16,8 @@ If required, that HTTP API can be changed to cater for the release 2 requirement
 
 * The application should support the navigability and actions presented in the following diagram.
 
+[[https://raw.githubusercontent.com/isel-leic-daw/1617v-public/master/img/daw.png]]
+
 * All actions are allowed for an administrator.
 
 * Support for bookmarking and deep-linking is highly valued.
