@@ -18,7 +18,7 @@ If required, that HTTP API can be changed to cater for the release 2 requirement
 
 [[https://raw.githubusercontent.com/isel-leic-daw/1617v-public/master/img/daw.png]]
 
-([larger image](https://raw.githubusercontent.com/isel-leic-daw/1617v-public/master/img/daw.png)
+([larger image](https://raw.githubusercontent.com/isel-leic-daw/1617v-public/master/img/daw.png))
 
 * An administrator can perform all actions.
 
