@@ -4,7 +4,7 @@
 
 ## Goals
 
-Create an academic management user interface, running on the browser and using exclusively the HTTP API developed for release 1 (except for loading of static content such as HTML, javascript and images).
+Create an academic management user interface, running on the browser and using exclusively the HTTP API developed for Release 1 (except for loading of static content such as HTML, javascript and images).
 If required, that HTTP API can be changed to cater for the release 2 requirements
 
 ## Requirements
@@ -18,7 +18,11 @@ If required, that HTTP API can be changed to cater for the release 2 requirement
 
 [[https://raw.githubusercontent.com/isel-leic-daw/1617v-public/master/img/daw.png]]
 
-* All actions are allowed for an administrator.
+([larger image](https://raw.githubusercontent.com/isel-leic-daw/1617v-public/master/img/daw.png)
+
+* An administrator can perform all actions.
+
+* An anonymous user can only access the courses list and details.
 
 * Support for bookmarking and deep-linking is highly valued.
 
