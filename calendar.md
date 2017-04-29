@@ -52,12 +52,15 @@
 
 * W8 - 24/4
   * Project 2 requirements
+  * Introduction to the second part of the course.
+  * The ECMAScript 6 programming language: `let` and `const`, arrow functions, promises, and destructuring.
   * Plan - The ECMAScript 6 programming language: `let` and `const`, arrow functions, classes, symbols, iterables and iterators, generators, string interpolation and templates, destructuring, rest operator, ES6 modules
   * Javascript development
     * ["ExploringJS" online book](http://exploringjs.com/es6/index.html)
-
     * [Promises](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise) 
-    * linters: [StandardJS](https://github.com/feross/standard)
+    * Linters: [StandardJS](https://github.com/feross/standard)
+    * [Class examples](https://github.com/isel-leic-daw/1617v-public/tree/master/code/js/es6demos)
+    * [Additional examples](https://github.com/isel-leic-daw/1617v-public/tree/master/code/js/es6examples)
 
 * W9 - 1/5
   * Plan - Module bundling ([webpack](https://webpack.github.io)) and transpiling ([babel](https://babeljs.io)).
