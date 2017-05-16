@@ -1,7 +1,7 @@
 ## Important dates ##
 
 * Project 1 delivery: 25 April 2017
-* Project 2 delivery: 29 May 2017
+* Project 2 delivery: ~~29 May 2017~~ 5 June 2017
 * Project 3 delivery: 26 June 2017
 
 ## Weeks ##
