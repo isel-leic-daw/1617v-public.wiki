@@ -41,11 +41,9 @@
     * Prefer the [Java-based configuration](https://docs.spring.io/spring/docs/current/spring-framework-reference/html/beans.html#beans-java)
   * [OpenAPI specification (Swagger)](https://github.com/OAI/OpenAPI-Specification)
  
-
 * W6 - 3/4
   * Friday: laboratory class
   
-
 * W7 - 17/4
   * Friday: laboratory class
   * Project 1 delivery
@@ -63,30 +61,34 @@
     * [Additional examples](https://github.com/isel-leic-daw/1617v-public/tree/master/code/js/es6examples)
 
 * W9 - 1/5
-  * Plan - Module bundling ([webpack](https://webpack.github.io)) and transpiling ([babel](https://babeljs.io)).
-  * Plan - Using [react.js](https://facebook.github.io/react/) to define the user interface.
+  * Module bundling ([webpack](https://webpack.github.io)) and transpiling ([babel](https://babeljs.io)).
+  * Using [react.js](https://facebook.github.io/react/) to define the user interface.
   
 * W10 - 8/5
-  * Plan - Client side routing, the browser history API and [react router](https://github.com/ReactTraining/react-router).
+  * More [react.js](https://facebook.github.io/react/).
+  * No class on Friday.
 
 * W11 - 15/5
-  * Plan - Client side state management using [Redux](http://redux.js.org)
-  * Friday: laboratory class
-
+  * Stateful components in [react.js](https://facebook.github.io/react/) - See [https://facebook.github.io/react/docs/state-and-lifecycle.html](https://facebook.github.io/react/docs/state-and-lifecycle.html).
+  * Forms in [react.js](https://facebook.github.io/react/) - See [https://facebook.github.io/react/docs/forms.html](https://facebook.github.io/react/docs/forms.html).
+  * Client side routing, the browser history API and [react router](https://github.com/ReactTraining/react-router).
+  
 * W12 - 22/5 
-  * Project 2 delivery
-  * Plan - HTTP API authentication and authorisation using OAuth 2.0 and OpenID Connect.
+  * More [react.js](https://facebook.github.io/react/).
+  * Friday: laboratory class.
 
 * S13 - 29/5
-  * Project 3 requirements
-  * Plan - TBD
+  * Plan: Authentication and access control for HTTP APIs and API-based Web applications. 
+  * Project 2 delivery.
 
 * S14 - 5/6
-  * Plan - TBD
+  * Project 3 requirements.
+  * Plan: load balancing and other operational issues.
 
 * S15 - 12/6
-  * End of regular classes
-  * Plan - laboratory class
+  * End of regular classes.
+  * Tuesday: no classes due to city holiday.
+  * Plan: leftovers.
 
 * S16 - 19/6
   * Project 3 delivery
