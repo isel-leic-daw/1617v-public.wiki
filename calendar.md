@@ -78,12 +78,15 @@
   * Friday: laboratory class.
 
 * S13 - 29/5
-  * Plan: Authentication and access control for HTTP APIs and API-based Web applications. 
+  * [CORS](http://chimera.labs.oreilly.com/books/1234000001708/ch15.html#_cross_origin_resource_sharing)
+  * Authentication and access control for HTTP APIs and API-based Web applications.
+    * [Chapter 16. The OAuth 2.0 Authorization Framework](http://chimera.labs.oreilly.com/books/1234000001708/ch16.html)
+  * No class on Friday due to personal issues.
   * Project 2 delivery.
 
 * S14 - 5/6
   * Project 3 requirements.
-  * Plan: load balancing and other operational issues.
+  * Plan: Authentication and access control for HTTP APIs and API-based Web applications.
 
 * S15 - 12/6
   * End of regular classes.
@@ -91,4 +94,6 @@
   * Plan: leftovers.
 
 * S16 - 19/6
+
+* S17 - 26/6
   * Project 3 delivery
