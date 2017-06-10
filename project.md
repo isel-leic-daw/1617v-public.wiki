@@ -11,7 +11,7 @@ Add support for token based access control, using the [OpenID Connect](opened co
 * Client application obtains user identity using the OIDC protocol.
 * Web API uses access tokens for access control.
 * Client application obtains access tokens using the OIDC protocol.
-* Implement the OpenID Provider (OP) (e.g using [MITREid Connect](https://github.com/mitreid-connect/)).
+* Implement the OpenID Provider (OP) (e.g using [MITREid Connect](https://github.com/mitreid-connect/)), using username and password authentication.
 
 ## Delivery
 
