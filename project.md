@@ -1,5 +1,22 @@
 # Project requirements 
 
+# Release 3
+
+## Goals
+
+Add support for token based access control, using the [OpenID Connect](opened connect) (OIDC) protocol, on both the API and browser-based client application. 
+
+## Requirements
+
+* Client application obtains user identity using the OIDC protocol.
+* Web API uses access tokens for access control.
+* Client application obtains access tokens using the OIDC protocol.
+* Implement the OpenID Provider (OP) (e.g using [MITREid Connect](https://github.com/mitreid-connect/)).
+
+## Delivery
+
+* The release 3 must be delivery until July 10, via the creation of a 1.0.0 tag on the GitHub repository.
+
 # Release 2
 
 ## Goals
