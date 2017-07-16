@@ -5,3 +5,5 @@
 [Resources](resources)
 
 [Project](project)
+
+[Project presentations ("Discussões")](presentations)
