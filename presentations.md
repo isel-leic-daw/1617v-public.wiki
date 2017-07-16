@@ -7,7 +7,7 @@
 * 11:00 - 12:30 - available, edit with project and student numbers
 * 14:00 - 15:30 - available, edit with project and student numbers
 * 15:30 - 17:00 - available, edit with project and student numbers
-* 15:30 - 17:00 - available, edit with project and student numbers
+* 17:00 - 18:30 - available, edit with project and student numbers
 
 ## 25 July, Tuesday ##
 
