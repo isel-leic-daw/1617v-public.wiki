@@ -23,4 +23,4 @@
 
 * 09:30 - 11:00 - available, edit with project and student numbers
 * 11:00 - 12:30 - available, edit with project and student numbers
-* 18:30 - 20:00 - available, edit with project and student numbers
+* 18:30 - 20:00 - 36688, https://github.com/isel-leic-daw/1617-2-LI41N-G19
