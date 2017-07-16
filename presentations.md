@@ -21,7 +21,6 @@
 
 ## 26 July, Wednesday ##
 
-* 08:00 - 09:30 - available, edit with project and student numbers
 * 09:30 - 11:00 - available, edit with project and student numbers
 * 11:00 - 12:30 - available, edit with project and student numbers
 * 18:30 - 20:00 - available, edit with project and student numbers
