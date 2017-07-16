@@ -5,7 +5,7 @@
 * 08:00 - 09:30 - available, edit with project and student numbers
 * 09:30 - 11:00 - available, edit with project and student numbers
 * 11:00 - 12:30 - available, edit with project and student numbers
-* 14:00 - 15:30 - Grupo 18: https://github.com/isel-leic-daw/1617-2-LI41N-G18
+* 14:00 - 15:30 - Grupo 18: 38225, 39188, 39364 -> https://github.com/isel-leic-daw/1617-2-LI41N-G18
 * 15:30 - 17:00 - available, edit with project and student numbers
 * 17:00 - 18:30 - available, edit with project and student numbers
 
