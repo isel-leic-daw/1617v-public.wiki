@@ -21,6 +21,6 @@
 
 ## 26 July, Wednesday ##
 
-* 09:30 - 11:00 - 31260, Group 21
+* 09:30 - 11:00 - 31260, Group 21, https://github.com/isel-leic-daw/1617-2-LI41N-G21
 * 11:00 - 12:30 - 39643, 40977, 40978, https://github.com/isel-leic-daw/1617-2-LI41N-G08
 * 18:30 - 20:00 - 36688, Group 19, https://github.com/isel-leic-daw/1617-2-LI41N-G19
