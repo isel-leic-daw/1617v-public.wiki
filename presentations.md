@@ -3,7 +3,7 @@
 ## 22 July, Saturday ##
 
 * 08:00 - 09:30 - available, edit with project and student numbers
-* 09:30 - 11:00 - available, edit with project and student numbers
+* 09:30 - 11:00 - https://github.com/isel-leic-daw/1617-2-LI41N-G15 , 38482 ,38511
 * 11:00 - 12:30 - 40625, 41497, https://github.com/isel-leic-daw/1617-2-LI41N-G3
 * 14:00 - 15:30 - 38225, 39188, 39364 -> https://github.com/isel-leic-daw/1617-2-LI41N-G18
 * 15:30 - 17:00 - https://github.com/isel-leic-daw/1617-2-LI41N-G10, 39611
