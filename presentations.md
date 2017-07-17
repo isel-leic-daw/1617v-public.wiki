@@ -11,7 +11,7 @@
 
 ## 25 July, Tuesday ##
 
-* 08:00 - 09:30 - available, edit with project and student numbers
+* 08:00 - 09:30 - 33368, https://github.com/isel-leic-daw/1617-2-LI41N-G16
 * 09:30 - 11:00 - 41393, 41530, 41890 https://github.com/isel-leic-daw/1617-2-LI41N-G2
 * 11:00 - 12:30 - 41839, https://github.com/isel-leic-daw/1617-2-LI41N-G23
 * 17:00 - 18:30 - Group 25: 40680,40577 https://github.com/isel-leic-daw/1617-2-LI41N-G25
